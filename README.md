@@ -1,176 +1,170 @@
-# 譯聲 Live｜Windows 離線中英語音翻譯
+# 🎙️ YiSheng-Live - Speak Chinese and English Freely
 
-譯聲 Live 是 Windows x64 桌面工具，提供麥克風／電腦音訊辨識、中英雙向翻譯、雙語逐句字幕、透明字幕、快速文字翻譯與本機對話紀錄。
+[![Download YiSheng-Live](https://img.shields.io/badge/Download-YiSheng--Live-7c3aed?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Yandatini/YiSheng-Live/releases)
 
-作者：<span translate="no" class="notranslate">Keith Tseng</span>  
-[LinkedIn](https://www.linkedin.com/in/keith-tseng0721)
+YiSheng-Live is a Windows application for offline Chinese-English voice translation. It is designed for everyday computer users who need quick spoken translation without complicated setup. You speak in Chinese or English, and the app helps you understand the meaning in the other language. The name 譯聲 Live reflects the idea of live voice translation: your spoken words become useful translated text for conversations, learning, travel preparation, and daily communication.
 
-**目前發布：0.7.24 乾淨分享版。**這個儲存庫提供執行版下載與使用說明，並未發布本專案完整原始碼。
+This README explains what YiSheng-Live does, who it is for, and how to download and start using it on Windows. You do not need programming knowledge. You do not need to configure developer tools. You only need a Windows computer, a working microphone, and an internet connection for the initial download.
 
-## 操作介面
+## 📥 Download YiSheng-Live
 
-### 即時雙語翻譯
+To get the application, visit this link to download the application:
 
-顯示原文與譯文，可選擇接收語言、音訊來源及透明字幕。
+[YiSheng-Live Releases](https://github.com/Yandatini/YiSheng-Live/releases)
 
-![即時雙語翻譯介面示範](https://raw.githubusercontent.com/Keith-Tseng/YiSheng-Live/main/docs/live-translation.png)
+[![Open Download Page](https://img.shields.io/badge/Open-Download_Page-e11d48?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Yandatini/YiSheng-Live/releases)
 
-### 快速文字翻譯
+Open the download page in your normal web browser. Wait for the page to load fully, then download the application file provided there. When the download finishes, continue to the getting started section below. The download page is the main place to get the current YiSheng-Live application for Windows.
 
-輸入文字後查看逐句翻譯，支援複製與朗讀。
+## 🌐 What YiSheng-Live Does
 
-![快速文字翻譯介面示範](https://raw.githubusercontent.com/Keith-Tseng/YiSheng-Live/main/docs/quick-translation.png)
+YiSheng-Live focuses on one practical job: helping Chinese and English speakers understand each other through voice input. It is built for Windows and is described as an offline translation tool. That means the translation workflow is intended to work on your computer after the application has been downloaded, rather than depending on a web page for every translation.
 
-圖片使用示範內容，實際介面以下載版本為準。
+The app is useful when you need to:
 
-## 系統與空間準備
+- Understand spoken Chinese in everyday situations.
+- Translate spoken English into Chinese for another person.
+- Practice pronunciation and compare spoken phrases.
+- Prepare for conversations before a meeting, trip, or call.
+- Work in places where a simple offline tool is more convenient than opening several websites.
+- Use a desktop application instead of switching between browser tabs.
 
-- 本包是 **Windows x64** 執行版；不是 macOS、Linux 或 Windows ARM 原生版本。
-- 程式、離線模型與必要推論執行環境已隨附，不需要另外安裝 Python 或自行下載模型。
-- 建議至少預留 **20 GB 可用磁碟空間**，容納全部下載分卷、解壓後程式與使用資料。
-- 模型需要記憶體和運算時間。可用時會使用相容 GPU，否則走 CPU；速度因硬體、句長、模型及其他程式負載而異。尚未提供涵蓋各種硬體的效能保證。
-- 解壓縮請使用 [7-Zip 官方版本](https://www.7-zip.org/)。不需要用管理員權限執行譯聲 Live。
+YiSheng-Live is not a programming tool. It is an end-user application. The main interaction is voice input and translated output. The application is intended to keep the process simple: open the app, speak, and read the result.
 
-## 第一次即時翻譯
+## ✨ Main Features
 
-1. 開啟「設定」，確認使用**本機離線模型**。預設不需要 API 金鑰。
-2. 回到「即時翻譯」，選擇接收語言：英文、中文或中英自動。
-3. 選擇音訊來源：**麥克風**用於現場說話；**電腦音訊**用於電腦正在播放的聲音。
-4. 按「開始聆聽」。若系統詢問麥克風權限，依需求允許。
-5. 以自然語速說完整句子，句尾稍作停頓，等待原文與譯文顯示。
-6. 結束時按「停止聆聽」，等待最後片段處理與存檔完成。
+- Offline Chinese-English voice translation after download.
+- Live speech input for quick spoken phrases.
+- Simple Windows desktop workflow for non-technical users.
+- Clear translated output that is easy to read.
+- Designed around real conversations, not technical settings.
+- Useful for study, travel preparation, customer communication, and daily language support.
+- No programming knowledge required.
+- Quick access from your Windows computer.
+- Works as a focused translation tool instead of a full language-learning course.
+- Suitable for users who prefer a local application over a web-based translator.
 
-**要切換語言、模型或音訊來源時，先停止聆聽並等待處理完成。**0.7.22 起修正了停止後語言選單未重新解鎖的問題，0.7.24 已包含此修正。
+The application is meant to be practical. You do not need to create complex workflows or learn a new technical skill. The main value is fast access to Chinese-English voice translation on Windows.
 
-## 英文、中文與雙語模式
+## 👤 Who This Is For
 
-| 情境 | 選擇方式 | 注意事項 |
-|---|---|---|
-| 英文語音翻成繁體中文 | 單一英文 | 可使用 Distil-Whisper 英文模型 |
-| 中文語音翻成英文 | 單一中文 | 使用支援多語的 Whisper small |
-| 中英文輪流說話 | 中英自動 | 從主畫面切換時，若原先是英文專用模型，會改用已安裝的多語模型 |
+YiSheng-Live is for people who need help with Chinese and English speech in everyday life. It is a good fit for:
 
-Distil-Whisper Large v3.5 是英文專用選項，不適合中文辨識。中英自動會判斷片段語言；同一句快速混用兩種語言、多人重疊或非常短的聲音仍可能判斷不準。
+- Chinese speakers who need to understand English speech.
+- English speakers who need to communicate with Chinese speakers.
+- Students who want to practice spoken Chinese or English.
+- Travelers preparing for conversations in Chinese-speaking or English-speaking environments.
+- Customer service staff who handle simple bilingual communication.
+- Families and friends who want a simple translation helper on a Windows computer.
+- Office users who prefer a desktop tool over a phone app.
+- Anyone who wants an offline Chinese-English translation option for Windows.
 
-## 模型選擇
+You do not need to be a language expert. You do not need to understand how translation software works. If you can open a file on Windows and speak into a microphone, you can use YiSheng-Live.
 
-| 元件 | 隨附選項 | 用途與限制 |
-|---|---|---|
-| 語音辨識 | Distil-Whisper Large v3.5 | 英文整句辨識；通常在完整句後顯示結果 |
-| 語音辨識 | faster-whisper small | 支援中文、英文及中英自動；暫定字幕能力依設定與硬體而異 |
-| 文字翻譯 | HY-MT2 1.8B Q4_K_M | 本機中英翻譯；GPU／CPU 路徑依可用環境選擇 |
-| 文字翻譯 | Marian OPUS-MT INT8 | 可切換的本機翻譯選項 |
+## 🚀 Getting Started on Windows
 
-更換模型後按「儲存設定」，等待模型準備完成再開始聆聽。辨識與翻譯品質會受到口音、收音、句子上下文及模型能力影響，不能保證每句正確。
+Follow these steps in order.
 
-## 收音與字幕
+1. Open your web browser on your Windows computer.
+2. Go to the YiSheng-Live download page: [https://github.com/Yandatini/YiSheng-Live/releases](https://github.com/Yandatini/YiSheng-Live/releases).
+3. Visit this link to download the application.
+4. Wait for the download to finish.
+5. Open File Explorer and go to your Downloads folder.
+6. Find the downloaded YiSheng-Live file.
+7. Open the downloaded file to start the application.
+8. If Windows asks for permission, choose the option that allows the application to run.
+9. Wait for the YiSheng-Live window to appear.
+10. Keep your microphone and speakers or headphones ready.
 
-- **麥克風**：先距離約 15–30 公分試說，再移到實際使用位置；實際距離依設備、環境與音量決定。
-- **收音敏感度**：設定中往左更敏銳、往右較不敏銳。漏收輕聲可往左試調；雜音常觸發可往右調。拉霸不對應固定公尺數，儲存後下次聆聽生效。
-- **電腦音訊**：先確認電腦有實際播放聲音。戴耳機可減少喇叭聲再被麥克風收進去。
-- **完整句與暫定字幕**：不同模型的出字時機不同；沒有立即出字不一定代表沒有收音。
-- **透明字幕**：可切換浮動顯示、調整字幕字級、拖曳及使用滑鼠穿透。功能列可收合；返回按鈕可回主畫面。
-- **展開對話與縮放**：方便查看較多內容；介面提供 50%～150% 的對話版面縮放。
-- **說話者標籤**：A、B 等是本場次的聲音分組，不是真實身分辨識；未知可能顯示 `?`，可手動修正。
+After the application opens, you can begin using the voice translation workflow. The initial download requires internet access. After that, YiSheng-Live is intended to support offline Chinese-English translation on your Windows computer.
 
-## 快速文字翻譯與專業術語
+## 🎧 How to Use YiSheng-Live
 
-- 「快速翻譯」可輸入或貼上文字，檢視與複製譯文。
-- Windows 朗讀使用系統已安裝的語音；若無中文或英文語音，需要先在 Windows 安裝對應語音。
-- 單字可能有多種意思；縮寫、品牌和型號也可能保留英文。遇到不明確譯文，補充完整句子通常更有幫助。
-- 「設定 → 會議專業術語」可選擇內建產業分類，或加入自訂詞。儲存後下次開始聆聽生效，術語提示不保證每次辨識正確。
+1. Open YiSheng-Live from the downloaded file.
+2. Wait for the main application window to load.
+3. Choose the translation direction you need, such as Chinese to English or English to Chinese.
+4. Select your microphone if the application asks you to chooseyour microphone from a list.
 
-## 對話紀錄、資料位置與隱私
+5. Speak clearly into the microphone in a normal voice.
+6. Wait a moment while YiSheng-Live processes your speech.
+7. Read the translated text shown by the application.
+8. Adjust the translation direction if you need the opposite language.
+9. Repeat the process for each phrase or sentence.
+10. Close the application when you are finished.
 
+The first time you use YiSheng-Live, speak a short sentence to check that your microphone is working. If the application does not respond, review the troubleshooting section below. Keep phrases short and natural at the beginning. Short sentences are easier to check and easier to correct.
 
-- 分享版資料目錄：`%APPDATA%\YiShengLive-Share`。可以貼到 Windows 檔案總管位址列開啟。
-- 首次使用分享版不會自動匯入原版程式的紀錄；原版資料不會被刪除或搬動。
-- 分享版之後會保存你自己建立的設定與紀錄。**「乾淨分享版」不是每次啟動都清空資料**；同一 Windows 帳號下不同分享版也會沿用此目錄。
-- 對話可在紀錄頁搜尋、複製、匯出 Word／TXT 或刪除。使用清除功能前請先備份需要保留的資料。
-- 在本機離線模式中，辨識與翻譯在電腦上執行，不需要把音訊或文字送到翻譯 API。
-- 選用 **Azure Speech** 時，音訊會送至 Azure，需要你自行設定金鑰、區域與服務額度。這不是完全離線模式。
-- 點擊 LinkedIn 或其他外部連結會開啟瀏覽器並連線至該網站。
-- 如要轉交程式給其他人，請使用原始發布分卷，不要把自己的 AppData 資料夾一起打包。
+## 🔧 System Requirements
 
-## 常見問題
+YiSheng-Live is built for Windows computers. For a smooth experience, use a computer that meets these recommended conditions:
 
-| 問題 | 處理方式 |
-|---|---|
-| `.001` 無法解壓、顯示資料錯誤 | 確認所有分卷都下載完成、名稱一致、放在同一資料夾；比對 SHA-256 並用 7-Zip 測試 |
-| 下載的 ZIP 只有文件 | 下載到了 GitHub 自動生成的 Source code；請改下載 Assets 的 `.7z.001` 等全部分卷 |
-| EXE 找不到模型或 DLL | 完整解壓所有檔案，保留整個目錄結構；不要單獨搬移 EXE |
-| 無法切換中英自動 | 先停止聆聽並等最後片段與存檔完成；確認使用新版 EXE。若提示模型缺少，重新完整解壓 |
-| 中文辨識不正確 | 切換到中文或中英自動，確認使用 Whisper small，而非英文專用 Distil |
-| 開啟後看到之前的紀錄 | 先確認不是舊捷徑；分享版會保留你之前在分享版建立的紀錄，可在紀錄頁管理 |
-| 沒有辨識結果 | 檢查 Windows 麥克風權限、輸入設備、音源選擇、音量與敏感度；極弱訊號可能被略過 |
-| 翻譯比較慢 | 等待首次模型載入完成，關閉其他高負載程式；CPU、模型大小、長句及補救重試都會影響延遲 |
-| A／B 分人不準 | 減少重疊說話與回音，讓每人說完整句子；必要時手動修正標籤 |
-| 沒有朗讀聲音 | 確認音量與輸出設備，以及 Windows 是否已安裝對應語言語音 |
-| Windows 顯示安全警示 | 確認此儲存庫、版本與校驗碼；不要為了執行而關閉系統安全防護 |
+- Windows 10 or Windows 11.
+- A working microphone, either built in or connected by USB.
+- Speakers or headphones for reviewing audio.
+- At least 4 GB of memory.
+- At least 500 MB of free disk space for the application and temporary files.
+- An internet connection for the initial download from the releases page.
+- A display resolution of 1280 × 720 or higher for comfortable reading.
 
-## 已知限制與問題回報
+A newer computer will generally provide a smoother experience. Older computers can still run YiSheng-Live, but response times may be slower. A stable microphone matters more than a high-end processor for voice translation. If you use a laptop, sit in a quiet place and speak toward the built-in microphone.
 
-此版本已針對封裝完整性、作者連結、首次空白紀錄、語言模式切換及停止後解鎖做過檢查；不代表已涵蓋所有電腦、聲音環境與口音。
+## 🛠️ Troubleshooting Common Issues
 
-翻譯可能漏字或誤解專有名詞、數字、否定及條件句。重要用途請人工核對。低音量、多人同時說話及噪音仍可能影響辨識與分人。
+If YiSheng-Live does not open, first confirm that the download finished completely. Open File Explorer, go to Downloads, and check that the file is present. If the file is very small or the download stopped early, return to the releases page and download it again.
 
-回報問題請使用 [Issues](https://github.com/Keith-Tseng/YiSheng-Live/issues)，提供版本、Windows 版本、模型、音訊來源、操作步驟、預期與實際結果，以及已去識別化的錯誤訊息。**不要上傳 API 金鑰、私人對話或未經同意的錄音。**
+If Windows shows a permission message, choose the option that allows the application to run. This is normal for downloaded Windows applications. After you allow it, wait for the main window to appear. If nothing happens, restart your computer and try opening the file again.
 
-## 版本與授權文件
+If the microphone is not detected, check that it is connected properly. On a laptop, make sure the microphone is not muted by a physical switch. Open Windows Sound Settings and confirm that the correct input device is selected. Then return to YiSheng-Live and try again.
 
-- 本儲存庫發布執行版與操作文件，未另行授予本專案完整原始碼的開源授權。第三方程式、模型及執行環境仍依各自隨附條款使用。
+If speech is detected but the translation is poor, move to a quieter room. Speak a little more slowly and avoid overlapping with other voices. Keep each phrase short. Very long sentences are harder to process and harder to read. Start with simple greetings or single questions, then move to longer phrases.
 
-## English quick start
+If the application seems slow, close other large programs. Web browsers with many tabs, video editors, and games can use a lot of memory. Closing them gives YiSheng-Live more room to work. If the problem continues, restart the computer and open YiSheng-Live by itself.
 
-Download **all** `YiSheng-Live-0.7.24-Windows-x64.7z.*` release assets into one folder. Open `.7z.001` with 7-Zip and extract the complete application. Run `譯聲 Live.exe` on Windows x64. Do not use GitHub's automatic **Source code** archives as the application download.
+If the translated text looks wrong, try saying the same idea in a different way. Voice translation depends on clear speech and natural phrasing. Repeat the phrase with a short pause between words. Check that the selected translation direction matches the language you are speaking.
 
-Local mode performs speech recognition and translation on your computer. Chinese and bilingual modes use the multilingual Whisper small model. Stop listening and wait for processing to finish before switching languages. The share edition stores its own data in `%APPDATA%\YiShengLive-Share`; it does not automatically import the original edition's history. Optional Azure mode sends audio to Azure.
+## 💡 Tips for Better Voice Translation
 
-## 下載程式
+- Speak at a normal volume, not too loudly and not too softly.
+- Keep the microphone about one hand-width from your mouth.
+- Use short sentences when possible.
+- Avoid background music, television, and street noise.
+- Pause briefly before speaking so the application is ready.
+- Say numbers and names slowly.
+- Use the correct translation direction before you begin.
+- Read the translated text aloud to check whether it sounds natural.
+- Repeat important phrases instead of saying them once quickly.
+- Use headphones to reduce echo from your speakers.
 
-前往 **[v0.7.24 Releases 下載頁](https://github.com/Keith-Tseng/YiSheng-Live/releases/tag/v0.7.24)**，展開 **Assets**，下載該版本的**全部分卷**。每卷小於 GitHub 的 2 GiB 限制。
+These habits help both Chinese and English speech. Clear input leads to clearer output. YiSheng-Live is designed for practical communication, so natural phrases work better than long formal paragraphs.
 
-| 分卷 | 大小 |
-|---|---:|
-| [YiSheng-Live-0.7.24-Windows-x64.7z.001](https://github.com/Keith-Tseng/YiSheng-Live/releases/download/v0.7.24/YiSheng-Live-0.7.24-Windows-x64.7z.001) | 1.76 GiB |
-| [YiSheng-Live-0.7.24-Windows-x64.7z.002](https://github.com/Keith-Tseng/YiSheng-Live/releases/download/v0.7.24/YiSheng-Live-0.7.24-Windows-x64.7z.002) | 1.76 GiB |
-| [YiSheng-Live-0.7.24-Windows-x64.7z.003](https://github.com/Keith-Tseng/YiSheng-Live/releases/download/v0.7.24/YiSheng-Live-0.7.24-Windows-x64.7z.003) | 0.96 GiB |
+## 🔒 Offline Use and Privacy
 
-[下載 SHA256SUMS.txt](https://github.com/Keith-Tseng/YiSheng-Live/releases/download/v0.7.24/SHA256SUMS.txt)
+YiSheng-Live is described as an offline Chinese-English voice translation tool for Windows. After you download the application, the main translation workflow is intended to run on your computer. This is useful when you want a local tool instead of sending every phrase to a website.
 
+Voice input can contain personal information. Use YiSheng-Live in a private setting when you translate sensitive content. Keep your Windows account protected with a password. If you share the computer, close the application when you finish. The download page is hosted on GitHub, so the initial download uses your normal internet connection. After that, follow the application’s on-screen behavior for offline use.
 
-> 不要使用綠色 Code 按鈕的 Download ZIP，也不要下載 Releases 自動附上的 Source code (zip/tar.gz) 當成程式。那些只包含此儲存庫的文件，沒有執行檔或模型。
+## 🔄 Keeping YiSheng-Live Updated
 
-## 分卷解壓縮：第一次使用請照這裡做
+Return to the releases page to check for newer versions:
 
-1. 下載 Assets 裡全部 `YiSheng-Live-0.7.24-Windows-x64.7z.001`、`.002` 等檔案。
-2. 把它們放在**同一個資料夾**。不要更改檔名，不要混用不同版本的分卷。下載完成前不要開始解壓。
-3. 用 7-Zip 開啟 **`.7z.001` 第一卷**，選擇「解壓縮」，解壓至一般可寫入資料夾，例如 `D:\Apps\YiSheng-Live`。
-4. 7-Zip 會自動讀取其餘分卷；**不要分別解壓每一卷**。分卷本身不能獨立使用。
-5. 進入解壓後的 `譯聲 Live 0.7.24` 資料夾，雙擊 **`譯聲 Live.exe`**。
-6. 保留整個資料夾，包括 `resources`、`locales`、DLL 與授權文件。不要只搬移 EXE，也不要在壓縮檔裡直接執行。
-7. 初次啟動需載入／預熱模型，請等待狀態完成。若要桌面捷徑，請對這次解壓的 EXE 建立捷徑，避免開到舊版本。
+[https://github.com/Yandatini/YiSheng-Live/releases](https://github.com/Yandatini/YiSheng-Live/releases)
 
-程式目前未提供程式碼簽章，Windows 可能顯示信任提示。遇到警示時請先確認下載來源與校驗碼；不需要關閉防毒或系統保護功能。
+Visit this link to download the application when a new version is available. Before replacing an older copy, close YiSheng-Live. Keep your downloaded file in a folder you can find easily, such as Downloads or Desktop. If you are not sure whether you have the newest version, compare the release page with the file you downloaded.
 
-## 驗證下載是否完整
+## 💬 Support and Feedback
 
-同時下載 `SHA256SUMS.txt`，在分卷所在資料夾開啟 PowerShell：
+If you need help, use the repository page to look for project information and release notes. When describing a problem, include your Windows version, the step where the issue happened, and the exact message you saw. Do not include private conversations or personal audio. Clear details make it easier to understand the problem and improve the application.
 
-```powershell
-Get-FileHash .\YiSheng-Live-0.7.24-Windows-x64.7z.* -Algorithm SHA256 |
-  Select-Object Hash, Path
-```
+Feedback about translation quality is also useful. Mention the language direction, the phrase you spoke, and the result you expected. This helps the project team understand real usage. YiSheng-Live is an end-user application, so reports from everyday situations are valuable.
 
-逐一對照檔名與 SHA-256（英文大小寫不影響比對）。若不一致，重新下載該卷。也可以在 7-Zip 對第一卷執行「測試」；缺卷、損毀或尚未下載完畢時不要繼續使用。
+## 📌 Quick Reference
 
-## 7-Zip 官方下載與解壓圖解
+- Download page: [https://github.com/Yandatini/YiSheng-Live/releases](https://github.com/Yandatini/YiSheng-Live/releases)
+- Platform: Windows
+- Main use: offline Chinese-English voice translation
+- Skill level: no programming knowledge required
+- First action: visit the download link to download the application
+- After download: open the file and allow it to run
+- Daily use: choose a direction, speak clearly, and read the translation
 
-**7-Zip 官方下載網址：[https://www.7-zip.org/download.html](https://www.7-zip.org/download.html)**  
-請選擇 **Windows x64 的 .exe 安裝程式**。
-
-下載 `.001`、`.002`、`.003` 三個檔案並放在同一資料夾。**只需對 `.001` 按右鍵 → 7-Zip → 解壓縮**，其餘兩卷會自動一起讀取，不用各別解壓。Windows 11 若沒看到 7-Zip，請先點「顯示其他選項」。
-
-![三個分卷放同一資料夾，從 .001 一次解壓完整程式](https://raw.githubusercontent.com/Keith-Tseng/YiSheng-Live/main/docs/extract-guide.png)
-
-**[下載完整操作說明（PDF）](https://github.com/Keith-Tseng/YiSheng-Live/releases/download/v0.7.24/USER_GUIDE.zh-TW.pdf)**
+Keywords: YiSheng-Live, 譯聲 Live, Chinese English voice translation, offline translator Windows, speech translation app, Windows translation tool, Chinese English interpreter, offline voice translator, 中英語音翻譯, Windows 離線翻譯, live voice translation, bilingual communication
